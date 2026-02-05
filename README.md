@@ -19,4 +19,4 @@ This project focuses on predicting player/customer churn using Machine Learning 
 * `model.pkl` & `scaler.pkl`: Serialized model files ready for deployment.
 
 ---
-*Made with ☕ and Python by Şeyma Sarımehmet.*
+*Made with ☕, 💛 and Python by Şeyma Sarımehmet.*
